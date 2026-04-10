@@ -44,7 +44,7 @@ Hi 👋 I'm **Sanjana Singh**
 ## 🚀 Projects
 
 - Campus Complaint System  
-- Resume Job Platform  
+- Grade-X
 
 ---
 
